@@ -1,0 +1,448 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "naming_series:naming_series",
+ "creation": "2026-12-18 10:41:24.258820",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_2iai",
+  "amended_from",
+  "naming_series",
+  "current_reading_date_previous_reading_date_details_section",
+  "customer_name",
+  "current_reading_date",
+  "reading_type",
+  "column_break_ifer",
+  "printer_contract",
+  "previous_reading_date",
+  "current_reading_previous_reading_details_section",
+  "current_bnw_reading_a4",
+  "current_color_reading_a4",
+  "current_bnw_reading_a3",
+  "current_color_reading_a3",
+  "current_bnw_reading_a5",
+  "current_color_reading_a5",
+  "column_break_vpmd",
+  "previous_bnw_reading_a4",
+  "previous_color_reading_a4",
+  "previous_bnw_reading_a3",
+  "previous_color_reading_a3",
+  "previous_bnw_reading_a5",
+  "previous_color_reading_a5",
+  "current_consumption_previous_consumption_details_section",
+  "current_consumption_bnw_a4",
+  "current_consumption_color_a4",
+  "current_consumption_bnw_a3",
+  "current_consumption_color_a3",
+  "current_consumption_bnw_a5",
+  "current_consumption_color_a5",
+  "column_break_jgim",
+  "previous_consumption_bnw_a4",
+  "previous_consumption_color_a4",
+  "previous_consumption_bnw_a3",
+  "previous_consumption_color_a3",
+  "previous_consumption_bnw_a5",
+  "previous_consumption_color_a5",
+  "billing_details_section",
+  "free_copies_bnw",
+  "prorated_free_copies_bnw",
+  "total_bnw_consumption",
+  "excess_bnw_copies",
+  "excess_bnw_rate",
+  "excess_bnw_amount",
+  "no_of_days_consumed",
+  "column_break_fkwc",
+  "free_copies_color",
+  "prorated_free_copies_color",
+  "total_color_consumption",
+  "excess_color_copies",
+  "excess_color_rate",
+  "excess_color_amount",
+  "reading_sheet",
+  "sales_invoice"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_2iai",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Counter Reading",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "current_reading_date_previous_reading_date_details_section",
+   "fieldtype": "Section Break",
+   "label": "Current Reading Date & Previous Reading Date Details"
+  },
+  {
+   "fieldname": "customer_name",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Customer Name",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "fieldname": "current_reading_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Current Reading Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_ifer",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "printer_contract",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Printer Contract",
+   "options": "Printer Contract",
+   "reqd": 1
+  },
+  {
+   "fieldname": "previous_reading_date",
+   "fieldtype": "Date",
+   "label": "Previous Reading Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Naming Series",
+   "options": "CR -.customer_name.-.####"
+  },
+  {
+   "fieldname": "current_reading_previous_reading_details_section",
+   "fieldtype": "Section Break",
+   "label": "Current Reading & Previous Reading Details"
+  },
+  {
+   "fieldname": "current_bnw_reading_a4",
+   "fieldtype": "Int",
+   "label": "Current BnW Reading (A4)"
+  },
+  {
+   "fieldname": "current_color_reading_a4",
+   "fieldtype": "Int",
+   "label": "Current Color Reading (A4)"
+  },
+  {
+   "fieldname": "current_bnw_reading_a3",
+   "fieldtype": "Int",
+   "label": "Current BnW Reading (A3)"
+  },
+  {
+   "fieldname": "current_color_reading_a3",
+   "fieldtype": "Int",
+   "label": "Current Color Reading (A3)"
+  },
+  {
+   "fieldname": "current_bnw_reading_a5",
+   "fieldtype": "Int",
+   "label": "Current BnW Reading (A5)"
+  },
+  {
+   "fieldname": "current_color_reading_a5",
+   "fieldtype": "Int",
+   "label": "Current Color Reading (A5)"
+  },
+  {
+   "fieldname": "column_break_vpmd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "previous_bnw_reading_a4",
+   "fieldtype": "Int",
+   "label": "Previous BnW Reading (A4)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "previous_color_reading_a4",
+   "fieldtype": "Int",
+   "label": "Previous Color Reading (A4)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "previous_bnw_reading_a3",
+   "fieldtype": "Int",
+   "label": "Previous BnW Reading (A3)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "previous_color_reading_a3",
+   "fieldtype": "Int",
+   "label": "Previous Color Reading (A3)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "previous_bnw_reading_a5",
+   "fieldtype": "Int",
+   "label": "Previous BnW Reading (A5)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "previous_color_reading_a5",
+   "fieldtype": "Int",
+   "label": "Previous Color Reading (A5)",
+   "read_only": 1
+  },
+  {
+   "default": "Regular",
+   "fieldname": "reading_type",
+   "fieldtype": "Select",
+   "label": "Reading Type",
+   "options": "\nRegular\nClosing"
+  },
+  {
+   "fieldname": "current_consumption_previous_consumption_details_section",
+   "fieldtype": "Section Break",
+   "label": "Current Consumption & Previous Consumption Details"
+  },
+  {
+   "fieldname": "current_consumption_bnw_a4",
+   "fieldtype": "Int",
+   "label": "Current Consumption BnW (A4)"
+  },
+  {
+   "fieldname": "current_consumption_color_a4",
+   "fieldtype": "Int",
+   "label": "Current Consumption Color (A4)"
+  },
+  {
+   "fieldname": "current_consumption_bnw_a3",
+   "fieldtype": "Int",
+   "label": "Current Consumption BnW (A3)"
+  },
+  {
+   "fieldname": "current_consumption_color_a3",
+   "fieldtype": "Int",
+   "label": "Current Consumption Color (A3)"
+  },
+  {
+   "fieldname": "current_consumption_bnw_a5",
+   "fieldtype": "Int",
+   "label": "Current Consumption BnW (A5)"
+  },
+  {
+   "fieldname": "current_consumption_color_a5",
+   "fieldtype": "Int",
+   "label": "Current Consumption Color (A5)"
+  },
+  {
+   "fieldname": "column_break_jgim",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "previous_consumption_bnw_a4",
+   "fieldtype": "Int",
+   "label": "Previous Consumption BnW (A4)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "previous_consumption_color_a4",
+   "fieldtype": "Int",
+   "label": "Previous Consumption Color (A4)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "previous_consumption_bnw_a3",
+   "fieldtype": "Int",
+   "label": "Previous Consumption BnW (A3)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "previous_consumption_color_a3",
+   "fieldtype": "Int",
+   "label": "Previous Consumption Color (A3)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "previous_consumption_bnw_a5",
+   "fieldtype": "Int",
+   "label": "Previous Consumption BnW (A5)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "previous_consumption_color_a5",
+   "fieldtype": "Int",
+   "label": "Previous Consumption Color (A5)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "billing_details_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Details"
+  },
+  {
+   "fetch_from": "printer_contract.free_copies_bnw",
+   "fieldname": "free_copies_bnw",
+   "fieldtype": "Int",
+   "label": "Free Copies Bnw",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_fkwc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "printer_contract.free_copies_color",
+   "fieldname": "free_copies_color",
+   "fieldtype": "Int",
+   "label": "Free Copies Color",
+   "read_only": 1
+  },
+  {
+   "fieldname": "prorated_free_copies_bnw",
+   "fieldtype": "Int",
+   "label": "Prorated Free Copies BnW",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_bnw_consumption",
+   "fieldtype": "Int",
+   "label": "Total BnW Consumption ",
+   "read_only": 1
+  },
+  {
+   "fieldname": "excess_bnw_amount",
+   "fieldtype": "Currency",
+   "label": "Excess BnW Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "no_of_days_consumed",
+   "fieldtype": "Int",
+   "label": "No. of Days Consumed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "prorated_free_copies_color",
+   "fieldtype": "Int",
+   "label": "Prorated Free Copies Color",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_color_consumption",
+   "fieldtype": "Int",
+   "label": "Total Color Consumption",
+   "read_only": 1
+  },
+  {
+   "fieldname": "excess_color_amount",
+   "fieldtype": "Currency",
+   "label": "Excess Color Amount",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "reading_sheet",
+   "fieldtype": "Attach Image",
+   "in_list_view": 1,
+   "label": "Reading Sheet",
+   "reqd": 1
+  },
+  {
+   "fieldname": "excess_bnw_copies",
+   "fieldtype": "Float",
+   "label": "Excess BnW Copies",
+   "read_only": 1
+  },
+  {
+   "fieldname": "excess_color_copies",
+   "fieldtype": "Float",
+   "label": "Excess Color Copies",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "printer_contract.excess_bnw_rate",
+   "fieldname": "excess_bnw_rate",
+   "fieldtype": "Currency",
+   "label": "Excess BnW Rate",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "printer_contract.excess_color_rate",
+   "fieldname": "excess_color_rate",
+   "fieldtype": "Currency",
+   "label": "Excess Color Rate",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sales_invoice",
+   "fieldtype": "Link",
+   "label": "Sales Invoice",
+   "no_copy": 1,
+   "options": "Sales Invoice",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-12-21 16:10:50.124282",
+ "modified_by": "Administrator",
+ "module": "Printer Meter Manager",
+ "name": "Counter Reading",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

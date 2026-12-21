@@ -1,6 +1,6 @@
 app_name = "counter_reading"
 app_title = "Printer Meter Manager"
-app_publisher = "Mohanraj T S & Marimuthu P"
+app_publisher = "Mohanraj T S"
 app_description = "Printer rental contracts and meter reading management"
 app_email = "mohanrajts400@gmail.com"
 app_license = "gpl-3.0"
@@ -25,6 +25,15 @@ app_license = "gpl-3.0"
 # Manage Dock on a developer-mode site and press Export to App, and it is written to
 # `counter_reading/dock/counter_reading/counter_reading.json` for git to carry. An app that ships none has no
 # rail: its sidebar gets a switcher in the header instead.
+
+doctype_js = {"Sales Invoice": "public/js/sales_invoice.js"}
+
+doc_events = {
+	"Sales Invoice": {
+		"on_cancel": "counter_reading.events.ignore_reading_link",
+		"on_submit": "counter_reading.printer_meter_manager.doctype.counter_reading.counter_reading.link_amended_invoice",
+	}
+}
 #
 # A companion app, one that extends a host app rather than standing on its own, says so with
 # `mount_on` on that same record, and its entries are appended to the host's rail. Mounting keeps
@@ -96,7 +105,7 @@ app_license = "gpl-3.0"
 # ------------
 
 # before_install = "counter_reading.install.before_install"
-# after_install = "counter_reading.install.after_install"
+after_install = "counter_reading.install.after_install"
 
 # Uninstallation
 # ------------

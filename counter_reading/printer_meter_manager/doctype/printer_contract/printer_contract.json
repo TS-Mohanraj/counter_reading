@@ -1,0 +1,289 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2026-11-27 13:10:54.051965",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "machine_details_section",
+  "enabled",
+  "asset_location",
+  "delivery_date",
+  "asset_name",
+  "install_movement",
+  "pullout_date",
+  "naming_series",
+  "printer_contract_details_section",
+  "customer_name",
+  "rental_amount",
+  "rental_frequency",
+  "free_copies_bnw",
+  "excess_bnw_rate",
+  "column_break_unxs",
+  "machine_serial",
+  "contract_start_date",
+  "reading_frequency",
+  "free_copies_color",
+  "excess_color_rate",
+  "reading_details_section",
+  "opening_reading_date",
+  "opening_reading_bnw_a4",
+  "opening_reading_bnw_a3",
+  "opening_reading_bnw_a5",
+  "column_break_ccqi",
+  "opening_reading_sheet",
+  "opening_reading_color_a4",
+  "opening_reading_color_a3",
+  "opening_reading_color_a5",
+  "readings_remainders_update_section",
+  "last_reading_date",
+  "column_break_bewv",
+  "next_reading_due_date"
+ ],
+ "fields": [
+  {
+   "fieldname": "machine_details_section",
+   "fieldtype": "Section Break",
+   "label": "Machine Details"
+  },
+  {
+   "default": "0",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled?"
+  },
+  {
+   "fieldname": "asset_location",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Asset Location",
+   "options": "Location",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "machine_serial.asset_name",
+   "fieldname": "asset_name",
+   "fieldtype": "Data",
+   "label": "Asset Name"
+  },
+  {
+   "fieldname": "printer_contract_details_section",
+   "fieldtype": "Section Break",
+   "label": "Printer Contract Details"
+  },
+  {
+   "fieldname": "customer_name",
+   "fieldtype": "Link",
+   "label": "Customer Name",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "rental_amount",
+   "fieldtype": "Int",
+   "label": "Rental Amount"
+  },
+  {
+   "fieldname": "rental_frequency",
+   "fieldtype": "Select",
+   "label": "Rental Frequency",
+   "options": "Monthly\nBi-Monthly\nQuarterly\nYearly"
+  },
+  {
+   "fieldname": "free_copies_bnw",
+   "fieldtype": "Int",
+   "label": "Free Copies BnW"
+  },
+  {
+   "fieldname": "excess_bnw_rate",
+   "fieldtype": "Currency",
+   "label": "Excess BnW Rate"
+  },
+  {
+   "fieldname": "column_break_unxs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "machine_serial",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Machine Serial",
+   "options": "Asset",
+   "reqd": 1
+  },
+  {
+   "fieldname": "contract_start_date",
+   "fieldtype": "Date",
+   "label": "Contract Start Date"
+  },
+  {
+   "fieldname": "reading_frequency",
+   "fieldtype": "Select",
+   "label": "Reading Frequency",
+   "options": "Monthly\nBi - Monthly\nQuarterly"
+  },
+  {
+   "fieldname": "free_copies_color",
+   "fieldtype": "Int",
+   "label": "Free Copies Color"
+  },
+  {
+   "fieldname": "excess_color_rate",
+   "fieldtype": "Currency",
+   "label": "Excess Color Rate"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Naming Series",
+   "options": "PC-.{customer_name}.-.YYYY.-.###"
+  },
+  {
+   "fieldname": "reading_details_section",
+   "fieldtype": "Section Break",
+   "label": "Reading Details"
+  },
+  {
+   "fieldname": "opening_reading_date",
+   "fieldtype": "Date",
+   "label": "Opening Reading Date"
+  },
+  {
+   "fieldname": "column_break_ccqi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "opening_reading_sheet",
+   "fieldtype": "Attach Image",
+   "label": "Opening Reading Sheet"
+  },
+  {
+   "fieldname": "opening_reading_bnw_a4",
+   "fieldtype": "Int",
+   "label": "Opening Reading BnW A4"
+  },
+  {
+   "fieldname": "opening_reading_color_a4",
+   "fieldtype": "Int",
+   "label": "Opening Reading Color A4"
+  },
+  {
+   "fieldname": "opening_reading_bnw_a3",
+   "fieldtype": "Int",
+   "label": "Opening Reading BnW A3"
+  },
+  {
+   "fieldname": "opening_reading_bnw_a5",
+   "fieldtype": "Int",
+   "label": "Opening Reading BnW A5"
+  },
+  {
+   "fieldname": "opening_reading_color_a3",
+   "fieldtype": "Int",
+   "label": "Opening Reading Color A3"
+  },
+  {
+   "fieldname": "opening_reading_color_a5",
+   "fieldtype": "Int",
+   "label": "Opening Reading Color A5"
+  },
+  {
+   "fieldname": "readings_remainders_update_section",
+   "fieldtype": "Section Break",
+   "label": "Readings Remainders update "
+  },
+  {
+   "fieldname": "last_reading_date",
+   "fieldtype": "Date",
+   "label": "Last Reading Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_bewv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "next_reading_due_date",
+   "fieldtype": "Date",
+   "label": "Next Reading Due Date"
+  },
+  {
+   "fieldname": "install_movement",
+   "fieldtype": "Link",
+   "label": "Install Movement",
+   "no_copy": 1,
+   "options": "Asset Movement",
+   "read_only": 1
+  },
+  {
+   "fieldname": "pullout_date",
+   "fieldtype": "Date",
+   "label": "Pullout Date",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "delivery_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Machine Delivery Date",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "link_doctype": "Counter Reading",
+   "link_fieldname": "printer_contract"
+  }
+ ],
+ "modified": "2026-12-21 16:10:17.970723",
+ "modified_by": "Administrator",
+ "module": "Printer Meter Manager",
+ "name": "Printer Contract",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts User",
+   "share": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "asset_name"
+}
