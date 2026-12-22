@@ -29,18 +29,6 @@ Rental companies charge a fixed rent plus a charge for copies above a free allow
 - Frappe Framework v16
 - ERPNext v16
 
-## Installation
-
-On Frappe Cloud, install the app from the Marketplace. For a self-hosted bench:
-
-```bash
-cd $PATH_TO_YOUR_BENCH
-bench get-app $URL_OF_THIS_REPO --branch version-16
-bench --site your-site install-app counter_reading
-```
-
-Complete the ERPNext setup wizard before installing, so Item Groups and UOMs exist.
-
 ## How to use
 
 1. Create a **Location** for each customer site, and a submitted **Asset** for each machine.
@@ -50,6 +38,8 @@ Complete the ERPNext setup wizard before installing, so Item Groups and UOMs exi
 5. To end a contract, submit a Closing reading, then move the machine to its return location.
 
 ## Good to know
+
+Complete the ERPNext setup wizard before installing, so Item Groups and UOMs exist.
 
 - The invoice includes **excess copies only**. Rental charges are not added to it.
 - Free copies are defined **per reading period**. Proration uses 30 days per month.
