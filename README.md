@@ -39,29 +39,10 @@ Rental companies charge a fixed rent plus a charge for copies above a free allow
 
 ## Good to know
 
-Complete the ERPNext setup wizard before installing, so Item Groups and UOMs exist.
-
+- Complete the ERPNext setup wizard before using the app, so Item Groups and UOMs exist.
 - The invoice includes **excess copies only**. Rental charges are not added to it.
 - Free copies are defined **per reading period**. Proration uses 30 days per month.
 - Billing items "A4 B/W" and "A4 Color" are created automatically if they do not exist.
-
-## Contributing
-
-This app uses `pre-commit` for formatting and linting. Install [pre-commit](https://pre-commit.com/#installation) and enable it:
-
-```bash
-cd apps/counter_reading
-pre-commit install
-```
-
-Tools used: ruff, eslint, prettier, pyupgrade.
-
-## CI
-
-GitHub Actions runs:
-
-- **CI:** installs the app and runs unit tests on every push to `version-16`
-- **Linters:** runs [Frappe Semgrep Rules](https://github.com/frappe/semgrep-rules) and [pip-audit](https://pypi.org/project/pip-audit/) on every pull request
 
 ## Authors
 
